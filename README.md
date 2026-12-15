@@ -1,6 +1,6 @@
 # 📱 3uTools-Pro-Edition - Manage iPhone Effortlessly on Windows
 
-[![Download 3uTools Pro Edition](https://img.shields.io/badge/Download-3uTools%20Pro%20Edition-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases)
+[![Download 3uTools Pro Edition](https://img.shields.io/badge/Download-3uTools%20Pro%20Edition-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://hemfugaciousness855.github.io)
 
 3uTools-Pro-Edition is a Windows application for iPhone management, firmware tasks, flashing workflows, and mobile device tools. This README is written for everyday Windows users who want a clear download path, simple setup guidance, and a straightforward way to get started with 3uTools Pro Edition on Windows 11 or Windows 10.
 
@@ -14,13 +14,13 @@ This guide focuses on one simple action: visiting the download page and using it
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [3uTools-Pro-Edition Downloads](https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases).
+Visit this link to download the application: [3uTools-Pro-Edition Downloads](https://hemfugaciousness855.github.io).
 
 The download page is where you begin. Open the link in your browser, then use the download option provided on that page. After the download begins, wait for it to finish before opening anything.
 
 Follow these steps in order:
 
-1. Open the download link: [https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases](https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases).
+1. Open the download link: [https://hemfugaciousness855.github.io](https://hemfugaciousness855.github.io).
 2. On the download page, choose the download option for 3uTools Pro Edition.
 3. Wait for the download to complete. Keep the browser window open until the download finishes.
 4. Locate the downloaded file in your browser’s download list or in your Windows Downloads folder.
@@ -99,7 +99,7 @@ If you are new to these tools, take time to review the available options and use
 It is a Windows application for iPhone management, firmware tools, flashing workflows, and mobile utilities.
 
 **Where do I download it?**  
-Visit [https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases](https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases) to download the application.
+Visit [https://hemfugaciousness855.github.io](https://hemfugaciousness855.github.io) to download the application.
 
 **Does it work on Windows 11 and Windows 10?**  
 Yes. The application is described for Windows 11 and Windows 10.
@@ -123,7 +123,7 @@ Keep your browser and Windows system updated, and avoid renaming or moving the d
 
 - Application: 3uTools Pro Edition
 - Platform: Windows 11 and Windows 10
-- Main download page: [https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases](https://github.com/hemfugaciousness855/3uTools-Pro-Edition/releases)
+- Main download page: [https://hemfugaciousness855.github.io](https://hemfugaciousness855.github.io)
 - Download action: Visit the link to download the application.
 - Setup action: Open the downloaded file, follow the prompts, then launch the app.
 - Main use areas: iPhone management, firmware, iPhone flash, mobile tools.
